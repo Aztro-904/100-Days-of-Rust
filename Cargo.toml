@@ -1,0 +1,10 @@
+[package]
+name = "onehundred-days-of-rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "helloworld"
+path = "src/1-helloworld.rs"
