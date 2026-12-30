@@ -8,3 +8,7 @@ edition = "2024"
 [[bin]]
 name = "helloworld"
 path = "src/1-helloworld.rs"
+
+[[bin]]
+name = "personalgreeting"
+path = "src/2-personalgreeting.rs"
