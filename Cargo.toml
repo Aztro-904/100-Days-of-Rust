@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+chrono = "0.4"
 
 [[bin]]
 name = "helloworld"
@@ -12,3 +13,7 @@ path = "src/1-helloworld.rs"
 [[bin]]
 name = "personalgreeting"
 path = "src/2-personalgreeting.rs"
+
+[[bin]]
+name = "agecalculator"
+path = "src/3-agecalculator.rs"
