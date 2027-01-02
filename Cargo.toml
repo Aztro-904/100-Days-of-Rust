@@ -21,3 +21,7 @@ path = "src/3-agecalculator.rs"
 [[bin]]
 name = "simplecalculator"
 path = "src/4-simplecalculator.rs"
+
+[[bin]]
+name = "temperatureconverter"
+path = "src/5-temperatureconverter.rs"
